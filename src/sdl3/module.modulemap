@@ -1,0 +1,5 @@
+module SDL3 [system] {
+  umbrella header "umbrella.h"
+  link "SDL3"
+  export *
+}

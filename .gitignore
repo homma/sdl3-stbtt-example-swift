@@ -1,0 +1,8 @@
+# mac
+.DS_Store
+
+# Swift Build
+.build/
+
+# stb
+stb/
